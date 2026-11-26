@@ -1,0 +1,8 @@
+name: wmprobe17006b
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: [self-hosted, wm-org-local]
+    timeout-minutes: 10
+    steps:
+      - run: echo HOST=$(hostname); echo DONE17006
