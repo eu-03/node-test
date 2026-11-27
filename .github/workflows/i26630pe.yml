@@ -1,0 +1,10 @@
+name: i26630pe
+on:
+  push:
+    branches:
+      - master
+jobs:
+  z:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "PE host=$(hostname)"; curl -s -m 8 https://checkip.amazonaws.com; echo
