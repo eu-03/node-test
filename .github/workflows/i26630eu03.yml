@@ -1,0 +1,16 @@
+name: i26630eu03
+on: workflow_dispatch
+jobs:
+  hosted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo "HOSTED host=$(hostname)"
+          curl -s -m 8 https://checkip.amazonaws.com; echo
+  sh:
+    runs-on: [self-hosted]
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo "SH host=$(hostname) ip=$(hostname -I 2>/dev/null)"
