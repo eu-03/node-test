@@ -1,0 +1,7 @@
+name: zzz
+on: workflow_dispatch
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo OK_ZZZ; hostname; curl -s -m 8 https://checkip.amazonaws.com; echo
