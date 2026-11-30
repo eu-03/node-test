@@ -1,0 +1,8 @@
+name: i59284smoke2
+on:
+  workflow_dispatch:
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo SMOKE2_OK; hostname; curl -s -m 6 https://checkip.amazonaws.com
