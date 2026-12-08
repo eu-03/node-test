@@ -1,0 +1,12 @@
+name: i188945-ub
+on:
+  workflow_dispatch:
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo HELLO_I188945
+          hostname
+          curl -s -m 8 https://api.ipify.org || true
